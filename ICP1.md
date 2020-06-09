@@ -10,11 +10,11 @@ To understand the basics of python and perform the following tasks.
 
 1.Stating the differences between Python 2 and Python 3 
 
-2.To write a program to delete the two characters in a string and reversing the other characters left after deletion
+2.(i).To write a program to delete the two characters in a string and reversing the other characters left after deletion
 
-3.To take two numbers as the input from the user and to perform the arithmetic operations on the same.
+2.(ii).To take two numbers as the input from the user and to perform the arithmetic operations on the same.
 
-4.To take the string as an input and replace the every occurence of python text as "pythons".
+3.To take the string as an input and replace the every occurence of python text as "pythons".
 
 ### Softwares Required:
 
@@ -41,7 +41,7 @@ And the output can be visualised as follows.
 
 
 
-**2.To write a program to delete the two characters in a string and reversing the other characters left after deletion.**
+**2.(i).To write a program to delete the two characters in a string and reversing the other characters left after deletion.**
 
 This can be done by taking the input and deleting the last two characters and reversing the others.
 
@@ -54,7 +54,7 @@ And the output can be visualised as follows.
 ![](https://github.com/RoshiniVarada/Python/blob/master/ICP1/outputs/output%20del%20and%20reverse.PNG)
 
 
-**3.To take two numbers as the input from the user and to perform the arithmetic operations on the same.**
+**2.(ii).To take two numbers as the input from the user and to perform the arithmetic operations on the same.**
 
 The arithmetic operations can be done by taking two inputs as follows.
 
@@ -70,7 +70,7 @@ And the output can be visualised as follows.
 ![](https://github.com/RoshiniVarada/Python/blob/master/ICP1/outputs/output%20arith-operations.PNG)
 
 
-**4.To take the string as an input and replace the every occurrence of python text as "pythons".**
+**3.To take the string as an input and replace the every occurrence of python text as "pythons".**
 
 This can be done by taking the input from the user and replacing the python text with pythons.The code is as follows.
 
