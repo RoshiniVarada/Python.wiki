@@ -34,7 +34,7 @@ To understand the basics of python and perform the following tasks.
 
 (iii).Then run the files and commit the files to github using github desktop or gitbash.
 
-### Tasks to be performed:
+### Tasks performed:
 
 **1.Stating the differences between Python 2 and Python 3**
 
