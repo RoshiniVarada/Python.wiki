@@ -82,6 +82,11 @@ And the output can be visualised as follows.
 ![](https://github.com/RoshiniVarada/Python/blob/master/ICP1/outputs/python%20replace.PNG)
 
 
+**Youtube Video link:**
+
+https://youtu.be/S-HT2wdozeM
+
+
 
 
 
