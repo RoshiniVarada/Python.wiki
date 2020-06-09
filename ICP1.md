@@ -4,7 +4,7 @@
 
 ### Basics of Python
 
-Objective
+### Objective
 
 To understand the basics of python and perform the following tasks.
 
@@ -16,13 +16,13 @@ To understand the basics of python and perform the following tasks.
 
 4.To take the string as an input and replace the every occurence of python text as "pythons".
 
-Softwares Required:
+### Softwares Required:
 
 Python 3 or Python 2
 
-Implementation:
+### Implementation:
 
-1.Stating the differences between Python 2 and Python 3 
+**1.Stating the differences between Python 2 and Python 3**
 
 Print the differences using a simple print statement as follows.
 
@@ -37,8 +37,11 @@ print("Difference between Python2 and Python3: \n"
 
 And the output can be visualised as follows.
 
+![](https://github.com/RoshiniVarada/Python/blob/master/ICP1/outputs/output%20Differences.PNG)
 
-2.To write a program to delete the two characters in a string and reversing the other characters left after deletion.
+
+
+**2.To write a program to delete the two characters in a string and reversing the other characters left after deletion.**
 
 This can be done by taking the input and deleting the last two characters and reversing the others.
 
@@ -48,8 +51,10 @@ print("Output:",output[::-1])
 
 And the output can be visualised as follows.
 
+![](https://github.com/RoshiniVarada/Python/blob/master/ICP1/outputs/output%20del%20and%20reverse.PNG)
 
-3.To take two numbers as the input from the user and to perform the arithmetic operations on the same.
+
+**3.To take two numbers as the input from the user and to perform the arithmetic operations on the same.**
 
 The arithmetic operations can be done by taking two inputs as follows.
 
@@ -62,8 +67,10 @@ print("Division:",input1/input2)
 
 And the output can be visualised as follows.
 
+![](https://github.com/RoshiniVarada/Python/blob/master/ICP1/outputs/output%20arith-operations.PNG)
 
-4.To take the string as an input and replace the every occurrence of python text as "pythons".
+
+**4.To take the string as an input and replace the every occurrence of python text as "pythons".**
 
 This can be done by taking the input from the user and replacing the python text with pythons.The code is as follows.
 
@@ -71,6 +78,8 @@ input = input("Enter the text to replace:")
 print("Output:",input.replace("python","pythons"))
 
 And the output can be visualised as follows.
+
+![](https://github.com/RoshiniVarada/Python/blob/master/ICP1/outputs/python%20replace.PNG)
 
 
 
