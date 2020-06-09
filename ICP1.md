@@ -18,9 +18,18 @@ To understand the basics of python and perform the following tasks.
 
 ### Softwares Required:
 
-Python 3 or Python 2
+1.Python 3 or Python 2
+2.Github
+3.Anaconda
+4.Pycharm
 
 ### Implementation:
+
+(i).Install the required softwares required (Installing python 3 or 2) is required.
+(ii).Incase if the task is to be performed in pycharm create the project in pycharm and create the required python files and add the default python interpreter(either python 2 or 3).
+(iii).Then run the files and commit the files to github using github desktop or gitbash.
+
+### Tasks to be performed:
 
 **1.Stating the differences between Python 2 and Python 3**
 
