@@ -69,7 +69,10 @@ And the output can be visualised as follows.
 ![](https://github.com/RoshiniVarada/Python/blob/master/ICP4/Outputs/output-2-guassian.PNG).
 
 
-3.The same method done in the question 2 can be followed but instead of creating guassian instance create SVC instance.
+**3.To find the accuracy score and classification report of linear SVM algorithm.**
+
+
+The same method done in the question 2 can be followed but instead of creating guassian instance create SVC instance.
 
 And the output can be visualised as follows.
 
