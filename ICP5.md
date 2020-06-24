@@ -61,13 +61,15 @@ print(corr['quality'].sort_values(ascending=False)[:3], '\n')
 
 ![](https://github.com/RoshiniVarada/Python/blob/master/ICP5/Outputs/correlated-3.PNG).
 
-**Inference:**
+
+**Note:**
 
 Here the top negative co-related features to the target can be identified using
 
 print(corr['quality'].sort_values(ascending=False)[-3:], '\n')
 
 ![](https://github.com/RoshiniVarada/Python/blob/master/ICP5/Outputs/neg-correlated.PNG).
+
 
 4.Printing null values.
 
@@ -82,9 +84,11 @@ print(nulls)
 
 ![](https://github.com/RoshiniVarada/Python/blob/master/ICP5/Outputs/null-count.PNG)
 
+
 **Inference:**
 
 There are no null values observed in this case.
+
 
 5.The missing values can be handled using
 
@@ -105,11 +109,13 @@ Now the r^2 score can be calculated on the test data using model.score
 
 print("R^2 is: ", model.score(X_test, y_test))
 
+
 **Inference:**
 
 The r^2 score is an indication to identify how the dataset fits the model.
 
 The more the r^2 value the more it fits the model.
+
 
 8.The RMSE value is calculated by using
 
