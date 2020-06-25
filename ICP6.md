@@ -97,7 +97,7 @@ Bonus Question
 ### BONUS QUESTION
 
 
-**1.a.Apply k-means algorithm on the PCA result using K-MEANS**
+**1.a.Apply k-means algorithm on the PCA result**
 
 
 ![](https://github.com/RoshiniVarada/Python/blob/master/ICP6/outputs/Bonus1-1-code.PNG)
@@ -105,7 +105,7 @@ Bonus Question
 ![](https://github.com/RoshiniVarada/Python/blob/master/ICP6/outputs/Bonus1-1-output.PNG)
 
 
-**1.b.Apply k-means algorithm on the  SCALED + PCA +k-MEANS**
+**1.b.Applying k-means algorithm on the  SCALED + PCA result**
 
 
 ![](https://github.com/RoshiniVarada/Python/blob/master/ICP6/outputs/Bonus1-2-code.PNG)
@@ -113,18 +113,18 @@ Bonus Question
 ![](https://github.com/RoshiniVarada/Python/blob/master/ICP6/outputs/Bonus1-2-output.PNG)
 
 
-**2.a.Plot the graphs for the clustering for PCA using K-MEANS**
+**2.a.Plotting graph for PCA + K-MEANS clustering**
 
 ![](https://github.com/RoshiniVarada/Python/blob/master/ICP6/outputs/Bonus2-1-code.PNG)
 
 ![](https://github.com/RoshiniVarada/Python/blob/master/ICP6/outputs/Bonus2-1-output.PNG)
 
 
-**2.b.Plot the graphs for the clustering for SCALED + PCA +k-MEANS**
+**2.b.Plotting graph for  SCALED + PCA +k-MEANS clustering**
 
-![](https://github.com/RoshiniVarada/Python/blob/master/ICP6/outputs/Bonus2-1-code.PNG)
+![](https://github.com/RoshiniVarada/Python/blob/master/ICP6/outputs/Bonus2-2-code.PNG)
 
-![](https://github.com/RoshiniVarada/Python/blob/master/ICP6/outputs/Bonus2-1-output.PNG)
+![](https://github.com/RoshiniVarada/Python/blob/master/ICP6/outputs/Bonus2-2-output.PNG)
 
 
 
