@@ -85,7 +85,7 @@ And the output can be visualised as follows.
 **Inference**
 
 
-Comparing the accuracy score, the naïve bayes classifier has a much higher score as compared to SVM hence in this scenario NB classifier is a better algorithm for this data set.
+Comparing the accuracy score, the naïve bayes classifier has a much higher score as compared to SVM hence in this scenario naïve bayes classifier is a better algorithm for this data set.
 
 
 
