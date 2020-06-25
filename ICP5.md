@@ -30,6 +30,7 @@ To perform an analysis on Linear and Multiple Regression
 
 **1.To plot GaurageArea field and SalePrice in scatter plot, then check which numbers are anomalies.**
 
+
 1.Use the ggplot and read the given csv data.
 
 2.Identify the mean and average values using describe function.(This is used to identify the outliers ,the outliers are identified as the 25 percent and 75 percent values).
@@ -44,12 +45,15 @@ To perform an analysis on Linear and Multiple Regression
 
 ![](https://github.com/RoshiniVarada/Python/blob/master/ICP5/Outputs/plot%20without%20outliers.PNG).
 
+
 * Here the outliers are removed by filtering the unncessary outliers.
+
 
 filter_data = train[(train.GarageArea > 365) & (train.GarageArea < 1095) & (train.SalePrice < 214000)]
 
 
 **2.To create multiple regression with the wine quality dataset.**
+
 
 1.Initially read the given data set.
 
@@ -93,6 +97,7 @@ There are no null values observed in this case.
 5.The missing values can be handled using
 
 data = train.select_dtypes(include=[np.number]).interpolate().dropna()
+
 
 6.Building the multiple regression model.
 
