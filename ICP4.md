@@ -82,6 +82,12 @@ And the output can be visualised as follows.
 ![](https://github.com/RoshiniVarada/Python/blob/master/ICP4/Outputs/3-svc.PNG).
 
 
+**Inference**
+
+
+Comparing the accuracy score, the naïve bayes classifier has a much higher score as compared to SVM hence in this scenario NB classifier is a better algorithm for this data set.
+
+
 
 
 
