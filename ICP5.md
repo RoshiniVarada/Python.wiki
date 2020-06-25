@@ -10,7 +10,7 @@
 
 To perform an analysis on Linear and Multiple Regression
 
-##Tasks
+## Tasks
 
 1.Delete all the outlier data for the GarageArea field. 
 
