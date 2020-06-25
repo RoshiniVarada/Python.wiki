@@ -27,13 +27,13 @@ To perform an analysis on K-Means,PCA and scaling
 
 Bonus Question
 
-1.a.Apply k-means algorithm on the PCA result using K-MEANS
+1.a.Apply k-means algorithm on the PCA result 
 
-1.b.Apply k-means algorithm on the  SCALED + PCA +k-MEANS
+1.b.Apply k-means algorithm on the  SCALED + PCA result
 
 2.a.Plot the graphs for the clustering for PCA using K-MEANS
 
-2.b.Plot the graphs for the clustering for SCALED + PCA +k-MEANS
+2.b.Plot the graphs for the clustering for SCALED + PCA using k-MEANS
 
 
 ### Softwares Required:
@@ -97,7 +97,7 @@ Bonus Question
 ### BONUS QUESTION
 
 
-**1.a.Apply k-means algorithm on the PCA result**
+**1.a.Applying k-means algorithm on the PCA result**
 
 
 ![](https://github.com/RoshiniVarada/Python/blob/master/ICP6/outputs/Bonus1-1-code.PNG)
