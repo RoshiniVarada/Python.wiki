@@ -43,6 +43,8 @@ Bonus Question
 2.Pandas
 
 3.scikit-learn libraries.
+4.Pandas
+5.seaborn
 
 
 ### Tasks performed:
