@@ -51,11 +51,15 @@ Bonus Question
 
 **1.a.Removing all the nulls in the given dataset.**
 
+* Here all the null values will be replaced by mean.
+
 ![](https://github.com/RoshiniVarada/Python/blob/master/ICP6/outputs/1-1-1-code.PNG)
 
 ![](https://github.com/RoshiniVarada/Python/blob/master/ICP6/outputs/1-1-1-output.PNG)
 
 **1.b.Finding the no of clusters using elbow method**
+
+* From the graph the number of clusters can be identified as 3.
 
 ![](https://github.com/RoshiniVarada/Python/blob/master/ICP6/outputs/1-1-2-code.PNG)
 
@@ -66,6 +70,7 @@ Bonus Question
 
 **2.Calculating the silhouette score for the normal dataset**
 
+
 ![](https://github.com/RoshiniVarada/Python/blob/master/ICP6/outputs/1-2-code.PNG)
 
 ![](https://github.com/RoshiniVarada/Python/blob/master/ICP6/outputs/1-2-output.PNG)
@@ -75,6 +80,7 @@ Bonus Question
 
 **3.Applying scaling to the dataset and calculating silhouette score**
 
+
 ![](https://github.com/RoshiniVarada/Python/blob/master/ICP6/outputs/1-3-code.PNG)
 
 ![](https://github.com/RoshiniVarada/Python/blob/master/ICP6/outputs/1-3-output.PNG)
@@ -83,6 +89,7 @@ Bonus Question
 ### QUESTION -4
 
 **4.Applying PCA on the normal dataset and the scaled dataset**
+
 
 ![](https://github.com/RoshiniVarada/Python/blob/master/ICP6/outputs/1-4-code.PNG)
 
