@@ -16,7 +16,7 @@ To learn the basics of keras.
 
 1.a.Add more Dense layers to the existing code and check how the accuracy changes.
 
-2.Change the data source to Breast Cancerdataset * available in the source folder and make required changes
+2.Change the data source to Breast Cancerdataset and calculate the accuracy and loss
 
 3.TNormalize the data before feeding the data to the model and check how the normalization change your accuracy.
 
