@@ -150,6 +150,11 @@ Digit prediction:
 After removal of scaling the accuracy decreases and the loss increases and after increasing the hidden layers the accuracy increases
 
 
+### Video Link
+
+https://youtu.be/vRNECDuvlNI
+
+
 
 
 
