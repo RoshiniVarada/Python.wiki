@@ -22,7 +22,7 @@ The objective of this ICP is to learn about neural Network, Backpropagation, Act
 
 ## Tasks:
 
-1.	Using the history object in the source code, plot the loss and accuracy for both training data and validation data.
+### 1.	Using the history object in the source code, plot the loss and accuracy for both training data and validation data.
 
 1.Train the data
 
@@ -69,7 +69,8 @@ Output:
  
 ![](https://github.com/RoshiniVarada/Python/blob/master/DL-ICP2/outputs/11.png)
 
-2.plot one of the images in the test data, and then do inferencing to check what is the prediction of the model on that single image in the test data
+
+### 2.plot one of the images in the test data, and then do inferencing to check what is the prediction of the model on that single image in the test data
 
  ![](https://github.com/RoshiniVarada/Python/blob/master/DL-ICP2/outputs/12.png)
 
@@ -79,7 +80,7 @@ Output:
 The loss is calculated as 0.14412 and accuracy is 0.955599
 
 
-3.We had used 2 hidden layers and Relu activation. Try to change the number of hidden layer and the activation to tanh or sigmoid and see what happens
+### 3.We had used 2 hidden layers and Relu activation. Try to change the number of hidden layer and the activation to tanh or sigmoid and see what happens
 
 
 
@@ -112,8 +113,10 @@ Loss and accuracy are calculated as
 Predicted digit is
 
  ![](https://github.com/RoshiniVarada/Python/blob/master/DL-ICP2/outputs/20.png)
+
  
-4. Run the same code without scaling the images, how the accuracy changes?
+### 4. Run the same code without scaling the images, how the accuracy changes?
+
 Removing scaling:
 
 
@@ -141,7 +144,9 @@ Digit prediction:
  
 ![](https://github.com/RoshiniVarada/Python/blob/master/DL-ICP2/outputs/26.png)
 
-Inference:
+
+### Inference:
+
 After removal of scaling the accuracy decreases and the loss increases and after increasing the hidden layers the accuracy increases
 
 
