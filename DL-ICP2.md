@@ -4,17 +4,24 @@
 
 ## DEEP LEARNING
 
-### Basics of Keras
+### To learn about neural networks,activation functions,Loss Functions and Minst datset of keras.
 
 ### Objective
-The objective of this ICP is to learn about neural Network, Backpropagation, Activation Function,  Activation Functions, Loss Functions, Gradient Descent (Optimization Algorithm) and Learning Rate and to work on the given Mnist dataset imported from Keras.
+
+The objective of this ICP is to learn about neural Network, Backpropagation, Activation Functions, Loss Functions, Gradient Descent (Optimization Algorithm) and Learning Rate and to work on the given Mnist dataset imported from Keras.
 
 ## Softwares Used
+
 •	Python 3 
+
 •	Pandas
+
 •	Keras
+
 •	TensorFlow
+
 ## Tasks:
+
 1.	Using the history object in the source code, plot the loss and accuracy for both training data and validation data.
 
 1.Train the data
