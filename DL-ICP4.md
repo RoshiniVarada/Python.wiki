@@ -99,3 +99,19 @@ From the above figures, it can be inferred that the loss for the model is higher
 **Loss**
 
 ![](https://github.com/RoshiniVarada/Python/blob/master/DL-ICP4/outputs/17.PNG)
+
+### Bonus Question
+
+Predicting the data with the h5 model saved in question 1
+
+![](https://github.com/RoshiniVarada/Python/blob/master/DL-ICP4/outputs/18.PNG)
+
+![](https://github.com/RoshiniVarada/Python/blob/master/DL-ICP4/outputs/19.PNG)
+
+![](https://github.com/RoshiniVarada/Python/blob/master/DL-ICP4/outputs/20.PNG)
+
+
+
+**Inference:**
+
+From the above figures, it can be inferred that the loss for the model is equal to the accuracy since there was two correct results out of four predictions which indicates that there is an increase than the previous model
