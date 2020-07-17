@@ -112,6 +112,3 @@ Predicting the data with the h5 model saved in question 1
 
 
 
-**Inference:**
-
-From the above figures, it can be inferred that the loss for the model is equal to the accuracy since there was two correct results out of four predictions which indicates that there is an increase than the previous model
