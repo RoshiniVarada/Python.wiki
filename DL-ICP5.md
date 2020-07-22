@@ -81,6 +81,13 @@ Printing the results
 
 ![](https://github.com/RoshiniVarada/Python/blob/master/DL-ICP5/outputs/13.PNG)
 
+### Bonus Question
+
+### Plotting loss and accuracy
+
+![](https://github.com/RoshiniVarada/Python/blob/master/DL-ICP5/outputs/15.PNG)
+
+![](https://github.com/RoshiniVarada/Python/blob/master/DL-ICP5/outputs/16.PNG)
 
 
 **YouTube Link:**
