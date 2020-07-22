@@ -81,6 +81,10 @@ Printing the results
 
 ![](https://github.com/RoshiniVarada/Python/blob/master/DL-ICP5/outputs/13.PNG)
 
+**Note**:
+
+Here the accuracy of the model is about 98 percent and loss is about 1 percent
+
 ### Bonus Question
 
 ### Plotting loss and accuracy
