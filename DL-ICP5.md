@@ -96,4 +96,4 @@ Here the accuracy of the model is about 98 percent and loss is about 1 percent
 
 **YouTube Link:**
 
-
+https://youtu.be/r2l31r0V9oM
