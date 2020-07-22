@@ -47,7 +47,7 @@ In this we are predicting the given text and implementing the sentiment analysis
 
 ![](https://github.com/RoshiniVarada/Python/blob/master/DL-ICP5/outputs/6.PNG)
 
-Note: The conclusion of the sentiment analysis is the tweet is positive with 0.5 and negative with 0.4 and neutral with 0.07
+Note: The conclusion of the sentiment analysis is the tweet is positive with 0.85 and negative with 0.09 and neutral with 0.05.Which indicates that the analysis of the text is positive
 
 ### 2.Apply GridSearchCV on the Sentiment dataset
 
