@@ -81,3 +81,8 @@ The goal of this ICP is to analyze simple and stacked autoencoders.
 ### Visualize the compressed version of the input data in the middle layer
 
 ![](https://github.com/RoshiniVarada/Python/blob/master/DL-ICP6/outputs/11.PNG)
+
+
+**Youtube Link**
+
+https://youtu.be/XCfBPPBW7NY
