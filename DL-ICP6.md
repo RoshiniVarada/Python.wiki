@@ -59,15 +59,15 @@ The goal of this ICP is to analyze simple and stacked autoencoders.
 
 ![](https://github.com/RoshiniVarada/Python/blob/master/DL-ICP6/outputs/6.PNG)
 
-### Original Image in the x_test data
+2. Original Image in the x_test data
 
 ![](https://github.com/RoshiniVarada/Python/blob/master/DL-ICP6/outputs/7.PNG)
 
-### Original Image with noise in the x_test data
+3. Original Image with noise in the x_test data
 
 ![](https://github.com/RoshiniVarada/Python/blob/master/DL-ICP6/outputs/8.PNG)
 
-### Reconstructed Image  with noise in the x_test data
+4. Reconstructed Image  with noise in the x_test data
 
 ![](https://github.com/RoshiniVarada/Python/blob/master/DL-ICP6/outputs/9.PNG)
 
